@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\Even or Odd Organizer\bin\Debug\Even or Odd Organizer.exe.config
+C:\Users\HP\source\repos\Even or Odd Organizer\bin\Debug\Even or Odd Organizer.exe
+C:\Users\HP\source\repos\Even or Odd Organizer\bin\Debug\Even or Odd Organizer.pdb
+C:\Users\HP\source\repos\Even or Odd Organizer\obj\Debug\Even or Odd Organizer.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\Even or Odd Organizer\obj\Debug\Even or Odd Organizer.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\Even or Odd Organizer\obj\Debug\Even or Odd Organizer.exe
+C:\Users\HP\source\repos\Even or Odd Organizer\obj\Debug\Even or Odd Organizer.pdb
